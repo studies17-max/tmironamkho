@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;width:100%}
+body{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#f5eaff 0%,#e9f4ff 48%,#fff0f5 100%);font-family:"Noto Sans Devanagari",sans-serif;color:#292344}
+.screen{width:min(100%,620px);text-align:center;padding:30px 18px}
+h1{font-size:clamp(32px,7vw,54px);font-weight:800;letter-spacing:-1px;line-height:1.35;margin:0 0 32px;color:#30245b}
+form{width:100%}
+input{display:block;width:100%;height:64px;border:2px solid #ded5f6;border-radius:16px;background:rgba(255,255,255,.92);padding:0 22px;text-align:center;font:500 18px "Noto Sans Devanagari",sans-serif;color:#30245b;outline:none;box-shadow:0 12px 35px rgba(89,66,145,.08);transition:border-color .2s,box-shadow .2s}
+input::placeholder{color:#aaa2bf}
+input:focus{border-color:#9472ed;box-shadow:0 0 0 5px rgba(148,114,237,.13),0 12px 35px rgba(89,66,145,.08)}
+#form-message{min-height:28px;margin:16px 0 0;font-size:14px;font-weight:600;color:#26966d}
+#form-message.error{color:#d34e72}
